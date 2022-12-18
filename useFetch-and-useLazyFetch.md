@@ -1,0 +1,2 @@
+- [useFetch](https://github.com/mogi86/study-nuxt3-v2/blob/v0.0.7/src/pages/use_fetch.vue) page rendering is blocked when access from [NuxtLink](https://github.com/mogi86/study-nuxt3-v2/blob/v0.0.7/src/pages/link.vue).
+- [useLazyFetch](https://github.com/mogi86/study-nuxt3-v2/blob/v0.0.7/src/pages/use_lazy_fetch.vue) page rendering **isn't** blocked when access from [NuxtLink](https://github.com/mogi86/study-nuxt3-v2/blob/v0.0.7/src/pages/link.vue).
