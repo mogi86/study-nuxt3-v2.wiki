@@ -1,0 +1,2 @@
+- It seems that both of `props.child` and `child` are worked when use `defineProps`.
+- Sample code: [src/components/propsChild.vue](https://github.com/mogi86/study-nuxt3-v2/blob/aaca061fdfc2cb522362af6ef5f13fee83bb4630/src/components/propsChild.vue)
